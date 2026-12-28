@@ -208,6 +208,25 @@ Workflow file: `.github/workflows/deploy.yml`
 
 ---
 
+---
+
+## Screenshots
+
+### Healthy Containers
+![Healthy containers](docs/screenshots/01-containers-healthy.png)
+
+### Health Endpoint & Port Checks
+![Health endpoint](docs/screenshots/02-health-endpoint.png)
+
+### Frontend UI
+![Frontend UI](docs/screenshots/03-frontend-ui.png)
+
+### GitHub Actions — Self-Hosted Deployment
+![GitHub Actions](docs/screenshots/04-github-actions-success.png)
+
+### Self-Hosted Runner Online
+![Runner online](docs/screenshots/05-runner-online.png)
+
 ## Author
 
 **Ajeet Pa** — DevOps Training Portfolio Project
